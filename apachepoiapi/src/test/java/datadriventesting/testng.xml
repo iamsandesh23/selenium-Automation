@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite" parallel = "tests" >
+
+  
+  	<test  thread-count="5" name="firefoxTest">
+  		<parameter name="browser"  value="firefox"/>
+    		<classes>
+      
+      			<class name="datadriventesting.ParameterDemo"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  
+  	<test thread-count="5" name="chromeTest">
+  		<parameter name="browser"  value="chrome"/>
+    		<classes>
+      
+      			<class name="datadriventesting.ParameterDemo"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

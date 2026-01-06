@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      
+      <class name="suiteExplanation1.TestClass2"/>
+      <class name="suiteExplanation1.TestClass1"/>
+      <class name="suiteExplanation1.TestClass3"/>
+
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
